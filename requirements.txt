@@ -4,7 +4,7 @@ anthropic==2.8.0
 openai==3.51.0
 python-dotenv==1.2.4
 requests==2.34.2
-yfinance==1.8.0
+yfinance==1.9.0
 pytest==9.2.0
 tzdata==2026.6
 feedparser==6.0.14
